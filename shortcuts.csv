@@ -273,7 +273,7 @@ fros,frontal sinus
 fs,fat strandings
 fso,features suggestive of 
 fva,Findings in visualized abdomen
-fvc,Findings in visualized chest
+fvc,false vocal cord
 fxn,function
 gb,gallbladder
 gbl,gallbladder lumen
@@ -794,3 +794,5 @@ aptrcc,(AP x TR x CC)
 mricss,Atlanto-dental interspace is normal.\n\nEffective foramen magnum diameter is normal.\n\nOdontoid process is normal.
 intu,intussusception
 ci,Clinical information:
+tvc,true vocal cord
+cco,complete collapse
