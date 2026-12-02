@@ -705,7 +705,7 @@ svdf,Small vessel disease (Fazekas grade-I)
 svdff,Small vessel disease (Fazekas grade-II)
 svdfff,Small vessel disease (Fazekas grade-III)
 svds,Multiple discrete and confluent T2/FLAIR high signal intensities are noted in bilateral periventricular white matter and centrum semi-ovale. No restriction of diffusion on DWI
-svdsc,Multiple hypodensities are noted in bilateral periventricular white matter and centrum semi-ovale
+svdsc,Ill-defined hypodensities are noted in bilateral periventricular white matter and centrum semi-ovale
 sx,surgery
 sym,symmetrical
 t1,T1
@@ -796,3 +796,5 @@ intu,intussusception
 ci,Clinical information:
 tvc,true vocal cord
 cco,complete collapse
+sls,superior lingular segment
+ils,inferior lingular segment

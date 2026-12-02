@@ -3530,7 +3530,7 @@ matches:
     propagate_case: true
 
   - trigger: "svdsc"
-    replace: "Multiple hypodensities are noted in bilateral periventricular white matter and centrum semi-ovale"
+    replace: "Ill-defined hypodensities are noted in bilateral periventricular white matter and centrum semi-ovale"
     word: true
     propagate_case: true
 
@@ -3981,6 +3981,16 @@ matches:
 
   - trigger: "cco"
     replace: "complete collapse"
+    word: true
+    propagate_case: true
+
+  - trigger: "sls"
+    replace: "superior lingular segment"
+    word: true
+    propagate_case: true
+
+  - trigger: "ils"
+    replace: "inferior lingular segment"
     word: true
     propagate_case: true
 
