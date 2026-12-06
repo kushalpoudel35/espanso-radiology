@@ -1609,7 +1609,7 @@ matches:
     word: true
     propagate_case: true
 
-  - trigger: "hyperen"
+  - trigger: "hyperenh"
     replace: "hyperenhancement"
     word: true
     propagate_case: true
@@ -1634,7 +1634,7 @@ matches:
     word: true
     propagate_case: true
 
-  - trigger: "hypoen"
+  - trigger: "hypoenh"
     replace: "hypoenhancement"
     word: true
     propagate_case: true
@@ -3991,6 +3991,16 @@ matches:
 
   - trigger: "ils"
     replace: "inferior lingular segment"
+    word: true
+    propagate_case: true
+
+  - trigger: "por"
+    replace: "polyp/ retention cyst"
+    word: true
+    propagate_case: true
+
+  - trigger: "smg"
+    replace: "submandibular gland"
     word: true
     propagate_case: true
 

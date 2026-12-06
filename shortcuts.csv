@@ -321,12 +321,12 @@ hwe,however
 hx,history
 hyperd,hyperdense
 hyperdy,hyperdensity
-hyperen,hyperenhancement
+hyperenh,hyperenhancement
 hypereng,hyperenhancing
 hyperenhg,hyperenhancing
 hypod,hypodense
 hypody,hypodensity
-hypoen,hypoenhancement
+hypoenh,hypoenhancement
 hypoeng,hypoenhancing
 hypoenhg,hypoenhancing
 iac,internal acoustic canal
@@ -798,3 +798,5 @@ tvc,true vocal cord
 cco,complete collapse
 sls,superior lingular segment
 ils,inferior lingular segment
+por,polyp/ retention cyst
+smg,submandibular gland
