@@ -160,7 +160,7 @@ csc,central spinal canal
 cso,centrum semi-ovale
 csp,cavum septum pellucidum
 cspev,cavum septum pellucidum et vergae
-cxr,chest x-ray
+cxr,chest X-ray
 d1,D1
 d10,D10
 d1011,D10-D11
@@ -795,8 +795,9 @@ mricss,Atlanto-dental interspace is normal.\n\nEffective foramen magnum diameter
 intu,intussusception
 ci,Clinical information:
 tvc,true vocal cord
-cco,complete collapse
+cco,"course, caliber and outline"
 sls,superior lingular segment
 ils,inferior lingular segment
 por,polyp/ retention cyst
 smg,submandibular gland
+coco,complete collapse

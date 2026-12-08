@@ -805,7 +805,7 @@ matches:
     propagate_case: true
 
   - trigger: "cxr"
-    replace: "chest x-ray"
+    replace: "chest X-ray"
     word: true
     propagate_case: true
 
@@ -3980,7 +3980,7 @@ matches:
     propagate_case: true
 
   - trigger: "cco"
-    replace: "complete collapse"
+    replace: "course, caliber and outline"
     word: true
     propagate_case: true
 
@@ -4001,6 +4001,11 @@ matches:
 
   - trigger: "smg"
     replace: "submandibular gland"
+    word: true
+    propagate_case: true
+
+  - trigger: "coco"
+    replace: "complete collapse"
     word: true
     propagate_case: true
 
