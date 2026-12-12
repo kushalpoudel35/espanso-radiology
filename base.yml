@@ -710,7 +710,7 @@ matches:
     propagate_case: true
 
   - trigger: "cnt"
-    replace: "centrilobular nodules giving tree in bud pattern"
+    replace: "centrilobular nodules giving tree-in-bud pattern"
     word: true
     propagate_case: true
 
@@ -3645,7 +3645,7 @@ matches:
     propagate_case: true
 
   - trigger: "tib"
-    replace: "tree in bud pattern"
+    replace: "tree-in-bud pattern"
     word: true
     propagate_case: true
 
@@ -4016,6 +4016,21 @@ matches:
 
   - trigger: "ist"
     replace: "interlobular septal thickening"
+    word: true
+    propagate_case: true
+
+  - trigger: "svds1"
+    replace: "Multiple discrete T2/FLAIR high signal intensities are noted in bilateral periventricular white matter and centrum semi-ovale. No restriction of diffusion on DWI"
+    word: true
+    propagate_case: true
+
+  - trigger: "svds2"
+    replace: "Multiple discrete and few confluent T2/FLAIR high signal intensities are noted in bilateral periventricular white matter and centrum semi-ovale. No restriction of diffusion on DWI"
+    word: true
+    propagate_case: true
+
+  - trigger: "svds3"
+    replace: "Multiple confluent T2/FLAIR high signal intensities are noted in bilateral periventricular white matter and centrum semi-ovale. No restriction of diffusion on DWI"
     word: true
     propagate_case: true
 

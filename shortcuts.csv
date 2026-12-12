@@ -141,7 +141,7 @@ cmn,centrilobular micronodules
 cn,centrilobular nodules
 cnap,calcified and non-calcified atherosclerotic plaques
 cnl,contralateral
-cnt,centrilobular nodules giving tree in bud pattern
+cnt,centrilobular nodules giving tree-in-bud pattern
 coc,corpus callosum
 cocon,collapse consolidation
 col,collection
@@ -728,7 +728,7 @@ thru,through
 thrut,throughout
 thy,thyroid
 ti,there is
-tib,tree in bud pattern
+tib,tree-in-bud pattern
 tm,tympanic membrane
 tmas,T2 high signal intensity noted in bilateral maxillary sinus - suggestive of sinusitis
 tnr,traversing nerve root
@@ -803,3 +803,6 @@ smg,submandibular gland
 coco,complete collapse
 cpam,congenital pulmonary airway malformation
 ist,interlobular septal thickening
+svds1,Multiple discrete T2/FLAIR high signal intensities are noted in bilateral periventricular white matter and centrum semi-ovale. No restriction of diffusion on DWI
+svds2,Multiple discrete and few confluent T2/FLAIR high signal intensities are noted in bilateral periventricular white matter and centrum semi-ovale. No restriction of diffusion on DWI
+svds3,Multiple confluent T2/FLAIR high signal intensities are noted in bilateral periventricular white matter and centrum semi-ovale. No restriction of diffusion on DWI
