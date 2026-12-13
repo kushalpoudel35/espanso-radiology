@@ -35,8 +35,10 @@ ant,anterior
 anty,anteriorly
 aoa,arch of aorta
 ap,anteroposterior
+apcctr,(AP x CC x TR)
 apos,apicoposterior segment
 approx,approximately
+aptrcc,(AP x TR x CC)
 apw,aortopulmonary window
 art,artery
 asc,ascending
@@ -106,7 +108,10 @@ carmeg,Cardiac size is enlarged with cardiothoracic ratio of
 cau,causing
 cbd,common bile duct
 cca,common carotid artery
+ccaptr,(CC x AP x TR)
 ccca,craniocaudal axis
+cco,"course, caliber and outline"
+cctrap,(CC x TR x AP)
 cde,central disc extrusion
 cdl,choledocholithiasis
 cdp,central disc protrusion
@@ -129,6 +134,7 @@ chemo,chemotherapy
 cholangioca,cholangiocarcinoma
 chr,chronic
 chrif,Well-defined T2 high FLAIR suppressed signal intensity with surrounding gliotic rim is noted in
+ci,Clinical information:
 cia,common iliac artery
 cic,cicatrization collapse
 cir,circumscribed
@@ -143,6 +149,7 @@ cnap,calcified and non-calcified atherosclerotic plaques
 cnl,contralateral
 cnt,centrilobular nodules giving tree-in-bud pattern
 coc,corpus callosum
+coco,complete collapse
 cocon,collapse consolidation
 col,collection
 coll,collateral
@@ -154,6 +161,7 @@ cor,coronal
 corr,correlation
 cp,cerebello-pontine
 cpa,cerebello-pontine angle
+cpam,congenital pulmonary airway malformation
 cpe,Centrilobular and paraseptal emphysematous changes
 cs,cervical spine
 csc,central spinal canal
@@ -291,6 +299,7 @@ gp,globus pallidus
 gsv,great saphenous vein
 gwm,grey and white matter
 gwmd,grey-white matter differentiation
+ha,headache
 hcc,hepatocellular carcinoma
 hcp,hydrocephalus
 hdn,hydronephrosis
@@ -321,13 +330,13 @@ hwe,however
 hx,history
 hyperd,hyperdense
 hyperdy,hyperdensity
-hyperenh,hyperenhancement
 hypereng,hyperenhancing
+hyperenh,hyperenhancement
 hyperenhg,hyperenhancing
 hypod,hypodense
 hypody,hypodensity
-hypoenh,hypoenhancement
 hypoeng,hypoenhancing
+hypoenh,hypoenhancement
 hypoenhg,hypoenhancing
 iac,internal acoustic canal
 ic,internal capsule
@@ -342,6 +351,7 @@ iia,internal iliac artery
 iiv,internal iliac vein
 ijv,internal jugular vein
 ild,interstitial lung disease
+ils,inferior lingular segment
 im,intramuscular
 ima,inferior mesenteric artery
 imln,intramammary lymph node
@@ -354,6 +364,7 @@ infy,inferiorly
 inp,infective pathology
 int,intermediate
 intm,intermediate
+intu,intussusception
 inv,involving
 invo,involvement
 ipc,interpolar calyx
@@ -363,6 +374,7 @@ irr,irregular
 isi,iso signal intensity
 isod,isodense
 iss,inferior sagittal sinus
+ist,interlobular septal thickening
 itfo,in the form of
 ith,inferior turbinate hypertrophy
 ivc,inferior vena cava
@@ -469,6 +481,13 @@ mpd,main pancreatic duct
 mpt,main pulmonary trunk
 mpv,main portal vein
 mra,main renal artery
+mricss,Atlanto-dental interspace is normal.\n\nEffective foramen magnum diameter is normal.\n\nOdontoid process is normal.
+mrimra,"Findings in MRA:\n\nBilateral ICA, MCA, ACA and PCA are normal in course, caliber and outline. No abnormal focal dilatation or stenosis noted in these arteries. No flow voids noted within these vessels.\n\nBilateral vertebral arteries, basilar artery and posterior cerebral arteries are normal in course, caliber and outline. No flow voids noted within these vessels."
+mrimrs,No abnormal metabolites are seen in MRS. No evidence of elevated Choline peak ( to suggest high mitotic activity) seen
+mrimrv,"Findings in MRV:\n\nStraight sinus, vein of Galen, internal cerebral vein and vein of Rosenthal are seen well.\n\nSuperior sagittal sinus, bilateral transverse sinus and sigmoid sinus are normal in course, caliber and signal intensity.\n\nNo evidence of sinus thrombosis."
+mriorbit,Findings in orbit:\n\nBilateral orbit including extraconal compartments are normal in signal intensity. No focal lesion seen.\n\nBilateral optic nerve sheath complexes are normal in signal intensity.\n\nBilateral cavernous sinuses show normal signal intensity.
+mrisij,"Findings in SIJ:\n\nThe sacroiliac joints are normal shape with normal development of the sacrum and iliac wings and a normal-appearing lumbosacral junction.\n\nThe joint space is of normal width on both sides. The joint contours are smooth and sharply defined.\n\nThe subchondral bone marrow appears normal. There are no marginal osteophytes.\n\nThe sacrum and iliac wings also contain normal bone marrow and present smooth, intact cortical boundaries. The sacral neural foramina are of normal width. The nerve filaments show normal course and diameter, and the width of the sacral spinal canal is normal.\n\nThe muscles and the imaged organs of the lesser pelvis show no abnormalities."
+mriwss,"Findings in whole spine screening:\n\nCurvature is maintained.\n\nOdontoid process is normal.\n\nAtlanto-dental interspace is normal. Effective foramen magnum diameter is normal.\n\nVertebral bodies show normal height, alignment and signal intensity.\n\nDisc spaces show normal signal intensity and height in all the levels.\n\nCentral spinal canal and bilateral neural foramina are normal in caliber.\n\nSpinal cord appears normal in morphology and signal intensity. No e/o SOL/cord edema.\n\nPosterior elements are grossly normal in signal intensity.\n\nALL, PLL, spinous ligaments and ligamentum flavum are normal in configuration and signal intensity.\n\nPre and paravertebral soft tissues appear normal."
 mrv,main renal vein
 ms,multiple sclerosis
 mul,multiple
@@ -577,6 +596,7 @@ pod,pouch of Douglas
 polip,Soft tissue density with convex outward margin is noted in right maxillary sinus – polyp/ retention cyst
 popa,popliteal artery
 popv,popliteal vein
+por,polyp/ retention cyst
 pos,posterior
 postop,post-operative
 posy,posteriorly
@@ -668,8 +688,10 @@ sigc,sigmoid colon
 sij,sacro-iliac joint
 sins,Mucosal thickening noted in bilateral maxillary sinus - suggestive of sinusitis
 slo,spanning a length of
+sls,superior lingular segment
 sm,splenomegaly
 sma,superior mesenteric artery
+smg,submandibular gland
 smv,superior mesenteric vein
 snp,sinonasal polyposis
 sol,space occupying lesion
@@ -704,7 +726,10 @@ svd,Small vessel disease
 svdf,Small vessel disease (Fazekas grade-I)
 svdff,Small vessel disease (Fazekas grade-II)
 svdfff,Small vessel disease (Fazekas grade-III)
-svds,Multiple discrete and confluent T2/FLAIR high signal intensities are noted in bilateral periventricular white matter and centrum semi-ovale. No restriction of diffusion on DWI
+svds,"Multiple discrete and few confluent T2/FLAIR hyperintensities are noted in subcortical, deep & periventricular white matter of bilateral frontoparietal lobes. No restriction of diffusion on DWI"
+svds1,"Multiple discrete T2/FLAIR hyperintensities are noted in subcortical, deep & periventricular white matter of bilateral frontoparietal lobes. No restriction of diffusion on DWI"
+svds2,"Multiple discrete and few confluent T2/FLAIR hyperintensities are noted in subcortical, deep & periventricular white matter of bilateral frontoparietal lobes. No restriction of diffusion on DWI"
+svds3,"Multiple confluent T2/FLAIR hyperintensities are noted in subcortical, deep & periventricular white matter of bilateral frontoparietal lobes. No restriction of diffusion on DWI"
 svdsc,Ill-defined hypodensities are noted in bilateral periventricular white matter and centrum semi-ovale
 sx,surgery
 sym,symmetrical
@@ -740,9 +765,12 @@ tra,transverse
 trab,traction bronchiectasis
 trac,transverse colon
 trans,translation
+trapcc,(TR x AP x CC)
 tras,transverse sinus
+trccap,(TR x CC x AP)
 trif,trifurcation
 ts,thecal sac
+tvc,true vocal cord
 tx,treatment
 ub,urinary bladder
 ube,Urinary bladder is empty
@@ -778,31 +806,6 @@ wm,white matter
 wo,without
 wss,whole spine screening
 wt,weight
-mriwss,"Findings in whole spine screening:\n\nCurvature is maintained.\n\nOdontoid process is normal.\n\nAtlanto-dental interspace is normal. Effective foramen magnum diameter is normal.\n\nVertebral bodies show normal height, alignment and signal intensity.\n\nDisc spaces show normal signal intensity and height in all the levels.\n\nCentral spinal canal and bilateral neural foramina are normal in caliber.\n\nSpinal cord appears normal in morphology and signal intensity. No e/o SOL/cord edema.\n\nPosterior elements are grossly normal in signal intensity.\n\nALL, PLL, spinous ligaments and ligamentum flavum are normal in configuration and signal intensity.\n\nPre and paravertebral soft tissues appear normal."
-mrimrv,"Findings in MRV:\n\nStraight sinus, vein of Galen, internal cerebral vein and vein of Rosenthal are seen well.\n\nSuperior sagittal sinus, bilateral transverse sinus and sigmoid sinus are normal in course, caliber and signal intensity.\n\nNo evidence of sinus thrombosis."
-mrimra,"Findings in MRA:\n\nBilateral ICA, MCA, ACA and PCA are normal in course, caliber and outline. No abnormal focal dilatation or stenosis noted in these arteries. No flow voids noted within these vessels.\n\nBilateral vertebral arteries, basilar artery and posterior cerebral arteries are normal in course, caliber and outline. No flow voids noted within these vessels."
-mriorbit,Findings in orbit:\n\nBilateral orbit including extraconal compartments are normal in signal intensity. No focal lesion seen.\n\nBilateral optic nerve sheath complexes are normal in signal intensity.\n\nBilateral cavernous sinuses show normal signal intensity.
-mrimrs,No abnormal metabolites are seen in MRS. No evidence of elevated Choline peak ( to suggest high mitotic activity) seen
-mrisij,"Findings in SIJ:\n\nThe sacroiliac joints are normal shape with normal development of the sacrum and iliac wings and a normal-appearing lumbosacral junction.\n\nThe joint space is of normal width on both sides. The joint contours are smooth and sharply defined.\n\nThe subchondral bone marrow appears normal. There are no marginal osteophytes.\n\nThe sacrum and iliac wings also contain normal bone marrow and present smooth, intact cortical boundaries. The sacral neural foramina are of normal width. The nerve filaments show normal course and diameter, and the width of the sacral spinal canal is normal.\n\nThe muscles and the imaged organs of the lesser pelvis show no abnormalities."
-ha,headache
-apcctr,(AP x CC x TR)
-trapcc,(TR x AP x CC)
-trccap,(TR x CC x AP)
-ccaptr,(CC x AP x TR)
-cctrap,(CC x TR x AP)
-aptrcc,(AP x TR x CC)
-mricss,Atlanto-dental interspace is normal.\n\nEffective foramen magnum diameter is normal.\n\nOdontoid process is normal.
-intu,intussusception
-ci,Clinical information:
-tvc,true vocal cord
-cco,"course, caliber and outline"
-sls,superior lingular segment
-ils,inferior lingular segment
-por,polyp/ retention cyst
-smg,submandibular gland
-coco,complete collapse
-cpam,congenital pulmonary airway malformation
-ist,interlobular septal thickening
-svds1,Multiple discrete T2/FLAIR high signal intensities are noted in bilateral periventricular white matter and centrum semi-ovale. No restriction of diffusion on DWI
-svds2,Multiple discrete and few confluent T2/FLAIR high signal intensities are noted in bilateral periventricular white matter and centrum semi-ovale. No restriction of diffusion on DWI
-svds3,Multiple confluent T2/FLAIR high signal intensities are noted in bilateral periventricular white matter and centrum semi-ovale. No restriction of diffusion on DWI
+aw,associated with
+mac,mastoid air cells
+tmac,T2 high signal intensity is noted in right mastoid air cells - likely mastoiditis/ mastoid effusion

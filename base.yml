@@ -179,6 +179,11 @@ matches:
     word: true
     propagate_case: true
 
+  - trigger: "apcctr"
+    replace: "(AP x CC x TR)"
+    word: true
+    propagate_case: true
+
   - trigger: "apos"
     replace: "apicoposterior segment"
     word: true
@@ -186,6 +191,11 @@ matches:
 
   - trigger: "approx"
     replace: "approximately"
+    word: true
+    propagate_case: true
+
+  - trigger: "aptrcc"
+    replace: "(AP x TR x CC)"
     word: true
     propagate_case: true
 
@@ -534,8 +544,23 @@ matches:
     word: true
     propagate_case: true
 
+  - trigger: "ccaptr"
+    replace: "(CC x AP x TR)"
+    word: true
+    propagate_case: true
+
   - trigger: "ccca"
     replace: "craniocaudal axis"
+    word: true
+    propagate_case: true
+
+  - trigger: "cco"
+    replace: "course, caliber and outline"
+    word: true
+    propagate_case: true
+
+  - trigger: "cctrap"
+    replace: "(CC x TR x AP)"
     word: true
     propagate_case: true
 
@@ -649,6 +674,11 @@ matches:
     word: true
     propagate_case: true
 
+  - trigger: "ci"
+    replace: "Clinical information:"
+    word: true
+    propagate_case: true
+
   - trigger: "cia"
     replace: "common iliac artery"
     word: true
@@ -719,6 +749,11 @@ matches:
     word: true
     propagate_case: true
 
+  - trigger: "coco"
+    replace: "complete collapse"
+    word: true
+    propagate_case: true
+
   - trigger: "cocon"
     replace: "collapse consolidation"
     word: true
@@ -771,6 +806,11 @@ matches:
 
   - trigger: "cpa"
     replace: "cerebello-pontine angle"
+    word: true
+    propagate_case: true
+
+  - trigger: "cpam"
+    replace: "congenital pulmonary airway malformation"
     word: true
     propagate_case: true
 
@@ -1459,6 +1499,11 @@ matches:
     word: true
     propagate_case: true
 
+  - trigger: "ha"
+    replace: "headache"
+    word: true
+    propagate_case: true
+
   - trigger: "hcc"
     replace: "hepatocellular carcinoma"
     word: true
@@ -1609,13 +1654,13 @@ matches:
     word: true
     propagate_case: true
 
-  - trigger: "hyperenh"
-    replace: "hyperenhancement"
+  - trigger: "hypereng"
+    replace: "hyperenhancing"
     word: true
     propagate_case: true
 
-  - trigger: "hypereng"
-    replace: "hyperenhancing"
+  - trigger: "hyperenh"
+    replace: "hyperenhancement"
     word: true
     propagate_case: true
 
@@ -1634,13 +1679,13 @@ matches:
     word: true
     propagate_case: true
 
-  - trigger: "hypoenh"
-    replace: "hypoenhancement"
+  - trigger: "hypoeng"
+    replace: "hypoenhancing"
     word: true
     propagate_case: true
 
-  - trigger: "hypoeng"
-    replace: "hypoenhancing"
+  - trigger: "hypoenh"
+    replace: "hypoenhancement"
     word: true
     propagate_case: true
 
@@ -1714,6 +1759,11 @@ matches:
     word: true
     propagate_case: true
 
+  - trigger: "ils"
+    replace: "inferior lingular segment"
+    word: true
+    propagate_case: true
+
   - trigger: "im"
     replace: "intramuscular"
     word: true
@@ -1774,6 +1824,11 @@ matches:
     word: true
     propagate_case: true
 
+  - trigger: "intu"
+    replace: "intussusception"
+    word: true
+    propagate_case: true
+
   - trigger: "inv"
     replace: "involving"
     word: true
@@ -1816,6 +1871,11 @@ matches:
 
   - trigger: "iss"
     replace: "inferior sagittal sinus"
+    word: true
+    propagate_case: true
+
+  - trigger: "ist"
+    replace: "interlobular septal thickening"
     word: true
     propagate_case: true
 
@@ -2346,6 +2406,41 @@ matches:
 
   - trigger: "mra"
     replace: "main renal artery"
+    word: true
+    propagate_case: true
+
+  - trigger: "mricss"
+    replace: "Atlanto-dental interspace is normal.\n\nEffective foramen magnum diameter is normal.\n\nOdontoid process is normal."
+    word: true
+    propagate_case: true
+
+  - trigger: "mrimra"
+    replace: "Findings in MRA:\n\nBilateral ICA, MCA, ACA and PCA are normal in course, caliber and outline. No abnormal focal dilatation or stenosis noted in these arteries. No flow voids noted within these vessels.\n\nBilateral vertebral arteries, basilar artery and posterior cerebral arteries are normal in course, caliber and outline. No flow voids noted within these vessels."
+    word: true
+    propagate_case: true
+
+  - trigger: "mrimrs"
+    replace: "No abnormal metabolites are seen in MRS. No evidence of elevated Choline peak ( to suggest high mitotic activity) seen"
+    word: true
+    propagate_case: true
+
+  - trigger: "mrimrv"
+    replace: "Findings in MRV:\n\nStraight sinus, vein of Galen, internal cerebral vein and vein of Rosenthal are seen well.\n\nSuperior sagittal sinus, bilateral transverse sinus and sigmoid sinus are normal in course, caliber and signal intensity.\n\nNo evidence of sinus thrombosis."
+    word: true
+    propagate_case: true
+
+  - trigger: "mriorbit"
+    replace: "Findings in orbit:\n\nBilateral orbit including extraconal compartments are normal in signal intensity. No focal lesion seen.\n\nBilateral optic nerve sheath complexes are normal in signal intensity.\n\nBilateral cavernous sinuses show normal signal intensity."
+    word: true
+    propagate_case: true
+
+  - trigger: "mrisij"
+    replace: "Findings in SIJ:\n\nThe sacroiliac joints are normal shape with normal development of the sacrum and iliac wings and a normal-appearing lumbosacral junction.\n\nThe joint space is of normal width on both sides. The joint contours are smooth and sharply defined.\n\nThe subchondral bone marrow appears normal. There are no marginal osteophytes.\n\nThe sacrum and iliac wings also contain normal bone marrow and present smooth, intact cortical boundaries. The sacral neural foramina are of normal width. The nerve filaments show normal course and diameter, and the width of the sacral spinal canal is normal.\n\nThe muscles and the imaged organs of the lesser pelvis show no abnormalities."
+    word: true
+    propagate_case: true
+
+  - trigger: "mriwss"
+    replace: "Findings in whole spine screening:\n\nCurvature is maintained.\n\nOdontoid process is normal.\n\nAtlanto-dental interspace is normal. Effective foramen magnum diameter is normal.\n\nVertebral bodies show normal height, alignment and signal intensity.\n\nDisc spaces show normal signal intensity and height in all the levels.\n\nCentral spinal canal and bilateral neural foramina are normal in caliber.\n\nSpinal cord appears normal in morphology and signal intensity. No e/o SOL/cord edema.\n\nPosterior elements are grossly normal in signal intensity.\n\nALL, PLL, spinous ligaments and ligamentum flavum are normal in configuration and signal intensity.\n\nPre and paravertebral soft tissues appear normal."
     word: true
     propagate_case: true
 
@@ -2889,6 +2984,11 @@ matches:
     word: true
     propagate_case: true
 
+  - trigger: "por"
+    replace: "polyp/ retention cyst"
+    word: true
+    propagate_case: true
+
   - trigger: "pos"
     replace: "posterior"
     word: true
@@ -3344,6 +3444,11 @@ matches:
     word: true
     propagate_case: true
 
+  - trigger: "sls"
+    replace: "superior lingular segment"
+    word: true
+    propagate_case: true
+
   - trigger: "sm"
     replace: "splenomegaly"
     word: true
@@ -3351,6 +3456,11 @@ matches:
 
   - trigger: "sma"
     replace: "superior mesenteric artery"
+    word: true
+    propagate_case: true
+
+  - trigger: "smg"
+    replace: "submandibular gland"
     word: true
     propagate_case: true
 
@@ -3525,7 +3635,22 @@ matches:
     propagate_case: true
 
   - trigger: "svds"
-    replace: "Multiple discrete and confluent T2/FLAIR high signal intensities are noted in bilateral periventricular white matter and centrum semi-ovale. No restriction of diffusion on DWI"
+    replace: "Multiple discrete and few confluent T2/FLAIR hyperintensities are noted in subcortical, deep & periventricular white matter of bilateral frontoparietal lobes. No restriction of diffusion on DWI"
+    word: true
+    propagate_case: true
+
+  - trigger: "svds1"
+    replace: "Multiple discrete T2/FLAIR hyperintensities are noted in subcortical, deep & periventricular white matter of bilateral frontoparietal lobes. No restriction of diffusion on DWI"
+    word: true
+    propagate_case: true
+
+  - trigger: "svds2"
+    replace: "Multiple discrete and few confluent T2/FLAIR hyperintensities are noted in subcortical, deep & periventricular white matter of bilateral frontoparietal lobes. No restriction of diffusion on DWI"
+    word: true
+    propagate_case: true
+
+  - trigger: "svds3"
+    replace: "Multiple confluent T2/FLAIR hyperintensities are noted in subcortical, deep & periventricular white matter of bilateral frontoparietal lobes. No restriction of diffusion on DWI"
     word: true
     propagate_case: true
 
@@ -3704,8 +3829,18 @@ matches:
     word: true
     propagate_case: true
 
+  - trigger: "trapcc"
+    replace: "(TR x AP x CC)"
+    word: true
+    propagate_case: true
+
   - trigger: "tras"
     replace: "transverse sinus"
+    word: true
+    propagate_case: true
+
+  - trigger: "trccap"
+    replace: "(TR x CC x AP)"
     word: true
     propagate_case: true
 
@@ -3716,6 +3851,11 @@ matches:
 
   - trigger: "ts"
     replace: "thecal sac"
+    word: true
+    propagate_case: true
+
+  - trigger: "tvc"
+    replace: "true vocal cord"
     word: true
     propagate_case: true
 
@@ -3894,143 +4034,18 @@ matches:
     word: true
     propagate_case: true
 
-  - trigger: "mriwss"
-    replace: "Findings in whole spine screening:\n\nCurvature is maintained.\n\nOdontoid process is normal.\n\nAtlanto-dental interspace is normal. Effective foramen magnum diameter is normal.\n\nVertebral bodies show normal height, alignment and signal intensity.\n\nDisc spaces show normal signal intensity and height in all the levels.\n\nCentral spinal canal and bilateral neural foramina are normal in caliber.\n\nSpinal cord appears normal in morphology and signal intensity. No e/o SOL/cord edema.\n\nPosterior elements are grossly normal in signal intensity.\n\nALL, PLL, spinous ligaments and ligamentum flavum are normal in configuration and signal intensity.\n\nPre and paravertebral soft tissues appear normal."
+  - trigger: "aw"
+    replace: "associated with"
     word: true
     propagate_case: true
 
-  - trigger: "mrimrv"
-    replace: "Findings in MRV:\n\nStraight sinus, vein of Galen, internal cerebral vein and vein of Rosenthal are seen well.\n\nSuperior sagittal sinus, bilateral transverse sinus and sigmoid sinus are normal in course, caliber and signal intensity.\n\nNo evidence of sinus thrombosis."
+  - trigger: "mac"
+    replace: "mastoid air cells"
     word: true
     propagate_case: true
 
-  - trigger: "mrimra"
-    replace: "Findings in MRA:\n\nBilateral ICA, MCA, ACA and PCA are normal in course, caliber and outline. No abnormal focal dilatation or stenosis noted in these arteries. No flow voids noted within these vessels.\n\nBilateral vertebral arteries, basilar artery and posterior cerebral arteries are normal in course, caliber and outline. No flow voids noted within these vessels."
-    word: true
-    propagate_case: true
-
-  - trigger: "mriorbit"
-    replace: "Findings in orbit:\n\nBilateral orbit including extraconal compartments are normal in signal intensity. No focal lesion seen.\n\nBilateral optic nerve sheath complexes are normal in signal intensity.\n\nBilateral cavernous sinuses show normal signal intensity."
-    word: true
-    propagate_case: true
-
-  - trigger: "mrimrs"
-    replace: "No abnormal metabolites are seen in MRS. No evidence of elevated Choline peak ( to suggest high mitotic activity) seen"
-    word: true
-    propagate_case: true
-
-  - trigger: "mrisij"
-    replace: "Findings in SIJ:\n\nThe sacroiliac joints are normal shape with normal development of the sacrum and iliac wings and a normal-appearing lumbosacral junction.\n\nThe joint space is of normal width on both sides. The joint contours are smooth and sharply defined.\n\nThe subchondral bone marrow appears normal. There are no marginal osteophytes.\n\nThe sacrum and iliac wings also contain normal bone marrow and present smooth, intact cortical boundaries. The sacral neural foramina are of normal width. The nerve filaments show normal course and diameter, and the width of the sacral spinal canal is normal.\n\nThe muscles and the imaged organs of the lesser pelvis show no abnormalities."
-    word: true
-    propagate_case: true
-
-  - trigger: "ha"
-    replace: "headache"
-    word: true
-    propagate_case: true
-
-  - trigger: "apcctr"
-    replace: "(AP x CC x TR)"
-    word: true
-    propagate_case: true
-
-  - trigger: "trapcc"
-    replace: "(TR x AP x CC)"
-    word: true
-    propagate_case: true
-
-  - trigger: "trccap"
-    replace: "(TR x CC x AP)"
-    word: true
-    propagate_case: true
-
-  - trigger: "ccaptr"
-    replace: "(CC x AP x TR)"
-    word: true
-    propagate_case: true
-
-  - trigger: "cctrap"
-    replace: "(CC x TR x AP)"
-    word: true
-    propagate_case: true
-
-  - trigger: "aptrcc"
-    replace: "(AP x TR x CC)"
-    word: true
-    propagate_case: true
-
-  - trigger: "mricss"
-    replace: "Atlanto-dental interspace is normal.\n\nEffective foramen magnum diameter is normal.\n\nOdontoid process is normal."
-    word: true
-    propagate_case: true
-
-  - trigger: "intu"
-    replace: "intussusception"
-    word: true
-    propagate_case: true
-
-  - trigger: "ci"
-    replace: "Clinical information:"
-    word: true
-    propagate_case: true
-
-  - trigger: "tvc"
-    replace: "true vocal cord"
-    word: true
-    propagate_case: true
-
-  - trigger: "cco"
-    replace: "course, caliber and outline"
-    word: true
-    propagate_case: true
-
-  - trigger: "sls"
-    replace: "superior lingular segment"
-    word: true
-    propagate_case: true
-
-  - trigger: "ils"
-    replace: "inferior lingular segment"
-    word: true
-    propagate_case: true
-
-  - trigger: "por"
-    replace: "polyp/ retention cyst"
-    word: true
-    propagate_case: true
-
-  - trigger: "smg"
-    replace: "submandibular gland"
-    word: true
-    propagate_case: true
-
-  - trigger: "coco"
-    replace: "complete collapse"
-    word: true
-    propagate_case: true
-
-  - trigger: "cpam"
-    replace: "congenital pulmonary airway malformation"
-    word: true
-    propagate_case: true
-
-  - trigger: "ist"
-    replace: "interlobular septal thickening"
-    word: true
-    propagate_case: true
-
-  - trigger: "svds1"
-    replace: "Multiple discrete T2/FLAIR high signal intensities are noted in bilateral periventricular white matter and centrum semi-ovale. No restriction of diffusion on DWI"
-    word: true
-    propagate_case: true
-
-  - trigger: "svds2"
-    replace: "Multiple discrete and few confluent T2/FLAIR high signal intensities are noted in bilateral periventricular white matter and centrum semi-ovale. No restriction of diffusion on DWI"
-    word: true
-    propagate_case: true
-
-  - trigger: "svds3"
-    replace: "Multiple confluent T2/FLAIR high signal intensities are noted in bilateral periventricular white matter and centrum semi-ovale. No restriction of diffusion on DWI"
+  - trigger: "tmac"
+    replace: "T2 high signal intensity is noted in right mastoid air cells - likely mastoiditis/ mastoid effusion"
     word: true
     propagate_case: true
 
