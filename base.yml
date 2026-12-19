@@ -3929,8 +3929,8 @@ matches:
     word: true
     propagate_case: true
 
-  - trigger: "usg"
-    replace: "ultrasonography"
+  - trigger: "ddx"
+    replace: "differential diagnoses"
     word: true
     propagate_case: true
 
@@ -4046,6 +4046,11 @@ matches:
 
   - trigger: "tmac"
     replace: "T2 high signal intensity is noted in right mastoid air cells - likely mastoiditis/ mastoid effusion"
+    word: true
+    propagate_case: true
+
+  - trigger: "pres"
+    replace: "posterior reversible encephalopathy syndrome"
     word: true
     propagate_case: true
 

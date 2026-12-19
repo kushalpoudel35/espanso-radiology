@@ -785,7 +785,7 @@ ull,upper lobe of left lung
 ulr,upper lobe of right lung
 upc,upper pole calyx
 upco,upper polar cortex
-usg,ultrasonography
+ddx,differential diagnoses
 usgc,USG correlation
 va,vertebral artery
 vb,vertebral body
@@ -809,3 +809,4 @@ wt,weight
 aw,associated with
 mac,mastoid air cells
 tmac,T2 high signal intensity is noted in right mastoid air cells - likely mastoiditis/ mastoid effusion
+pres,posterior reversible encephalopathy syndrome
