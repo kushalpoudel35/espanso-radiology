@@ -314,6 +314,11 @@ matches:
     word: true
     propagate_case: true
 
+  - trigger: "aw"
+    replace: "associated with"
+    word: true
+    propagate_case: true
+
   - trigger: "awa"
     replace: "as well as"
     word: true
@@ -979,6 +984,11 @@ matches:
     word: true
     propagate_case: true
 
+  - trigger: "ddx"
+    replace: "differential diagnoses"
+    word: true
+    propagate_case: true
+
   - trigger: "deg"
     replace: "degenerative"
     word: true
@@ -1401,6 +1411,11 @@ matches:
 
   - trigger: "fso"
     replace: "features suggestive of"
+    word: true
+    propagate_case: true
+
+  - trigger: "fu"
+    replace: "follow up"
     word: true
     propagate_case: true
 
@@ -2229,6 +2244,11 @@ matches:
     word: true
     propagate_case: true
 
+  - trigger: "mac"
+    replace: "mastoid air cells"
+    word: true
+    propagate_case: true
+
   - trigger: "malig"
     replace: "malignant"
     word: true
@@ -2336,6 +2356,11 @@ matches:
 
   - trigger: "mfp"
     replace: "maintained fat plane"
+    word: true
+    propagate_case: true
+
+  - trigger: "mhge"
+    replace: "microhemorrhage"
     word: true
     propagate_case: true
 
@@ -3019,6 +3044,11 @@ matches:
     word: true
     propagate_case: true
 
+  - trigger: "pres"
+    replace: "posterior reversible encephalopathy syndrome"
+    word: true
+    propagate_case: true
+
   - trigger: "prev"
     replace: "prevascular"
     word: true
@@ -3645,7 +3675,7 @@ matches:
     propagate_case: true
 
   - trigger: "svds2"
-    replace: "Multiple discrete and few confluent T2/FLAIR hyperintensities are noted in subcortical, deep & periventricular white matter of bilateral frontoparietal lobes. No restriction of diffusion on DWI"
+    replace: "Multiple discrete and confluent T2/FLAIR hyperintensities are noted in subcortical, deep & periventricular white matter of bilateral frontoparietal lobes. No restriction of diffusion on DWI"
     word: true
     propagate_case: true
 
@@ -3779,6 +3809,11 @@ matches:
     word: true
     propagate_case: true
 
+  - trigger: "tmac"
+    replace: "T2 high signal intensity is noted in right mastoid air cells - likely mastoiditis/ mastoid effusion"
+    word: true
+    propagate_case: true
+
   - trigger: "tmas"
     replace: "T2 high signal intensity noted in bilateral maxillary sinus - suggestive of sinusitis"
     word: true
@@ -3794,7 +3829,7 @@ matches:
     word: true
     propagate_case: true
 
-  - trigger: "tpor"
+  - trigger: "tpol"
     replace: "T2 high signal intensity with convex free margin is noted in right maxillary sinus - polyp/ retention cyst"
     word: true
     propagate_case: true
@@ -3929,11 +3964,6 @@ matches:
     word: true
     propagate_case: true
 
-  - trigger: "ddx"
-    replace: "differential diagnoses"
-    word: true
-    propagate_case: true
-
   - trigger: "usgc"
     replace: "USG correlation"
     word: true
@@ -4031,26 +4061,6 @@ matches:
 
   - trigger: "wt"
     replace: "weight"
-    word: true
-    propagate_case: true
-
-  - trigger: "aw"
-    replace: "associated with"
-    word: true
-    propagate_case: true
-
-  - trigger: "mac"
-    replace: "mastoid air cells"
-    word: true
-    propagate_case: true
-
-  - trigger: "tmac"
-    replace: "T2 high signal intensity is noted in right mastoid air cells - likely mastoiditis/ mastoid effusion"
-    word: true
-    propagate_case: true
-
-  - trigger: "pres"
-    replace: "posterior reversible encephalopathy syndrome"
     word: true
     propagate_case: true
 

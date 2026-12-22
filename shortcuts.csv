@@ -62,6 +62,7 @@ atsl,at the same level
 att,attenuating
 attn,attenuation
 atv,anterior tibial vein
+aw,associated with
 awa,as well as
 bct,brachiocephalic trunk
 ben,benign
@@ -195,6 +196,7 @@ d910,D9-D10
 dd,D/D:
 ddc,disc desiccation changes 
 ddmos,Disc desiccation changes with marginal osteophytes are noted at multiple vertebral levels
+ddx,differential diagnoses
 deg,degenerative
 dep,dependent
 des,descending
@@ -280,6 +282,7 @@ frol,frontal lobe
 fros,frontal sinus
 fs,fat strandings
 fso,features suggestive of 
+fu,follow up
 fva,Findings in visualized abdomen
 fvc,false vocal cord
 fxn,function
@@ -445,6 +448,7 @@ lul,left upper lobe
 lun,luminal narrowing
 luq,left upper quadrant
 lus,luminal stenosis
+mac,mastoid air cells
 malig,malignant
 maligp,malignant pathology
 mas,maxillary sinus
@@ -467,6 +471,7 @@ mef,mass effect
 mem,medial meniscus
 mets,metastasis
 mfp,maintained fat plane
+mhge,microhemorrhage
 mhv,middle hepatic vein
 min,minimal
 mlr,middle lobe of right lung
@@ -603,6 +608,7 @@ posy,posteriorly
 pp,peripheral
 ppc,post-procedural changes
 pred,predominantly
+pres,posterior reversible encephalopathy syndrome
 prev,prevascular
 pri,primary
 prob,probably
@@ -728,7 +734,7 @@ svdff,Small vessel disease (Fazekas grade-II)
 svdfff,Small vessel disease (Fazekas grade-III)
 svds,"Multiple discrete and few confluent T2/FLAIR hyperintensities are noted in subcortical, deep & periventricular white matter of bilateral frontoparietal lobes. No restriction of diffusion on DWI"
 svds1,"Multiple discrete T2/FLAIR hyperintensities are noted in subcortical, deep & periventricular white matter of bilateral frontoparietal lobes. No restriction of diffusion on DWI"
-svds2,"Multiple discrete and few confluent T2/FLAIR hyperintensities are noted in subcortical, deep & periventricular white matter of bilateral frontoparietal lobes. No restriction of diffusion on DWI"
+svds2,"Multiple discrete and confluent T2/FLAIR hyperintensities are noted in subcortical, deep & periventricular white matter of bilateral frontoparietal lobes. No restriction of diffusion on DWI"
 svds3,"Multiple confluent T2/FLAIR hyperintensities are noted in subcortical, deep & periventricular white matter of bilateral frontoparietal lobes. No restriction of diffusion on DWI"
 svdsc,Ill-defined hypodensities are noted in bilateral periventricular white matter and centrum semi-ovale
 sx,surgery
@@ -755,10 +761,11 @@ thy,thyroid
 ti,there is
 tib,tree-in-bud pattern
 tm,tympanic membrane
+tmac,T2 high signal intensity is noted in right mastoid air cells - likely mastoiditis/ mastoid effusion
 tmas,T2 high signal intensity noted in bilateral maxillary sinus - suggestive of sinusitis
 tnr,traversing nerve root
 tnrs,traversing nerve roots
-tpor,T2 high signal intensity with convex free margin is noted in right maxillary sinus - polyp/ retention cyst
+tpol,T2 high signal intensity with convex free margin is noted in right maxillary sinus - polyp/ retention cyst
 tpt,tibioperoneal trunk
 tr,there are
 tra,transverse
@@ -785,7 +792,6 @@ ull,upper lobe of left lung
 ulr,upper lobe of right lung
 upc,upper pole calyx
 upco,upper polar cortex
-ddx,differential diagnoses
 usgc,USG correlation
 va,vertebral artery
 vb,vertebral body
@@ -806,7 +812,3 @@ wm,white matter
 wo,without
 wss,whole spine screening
 wt,weight
-aw,associated with
-mac,mastoid air cells
-tmac,T2 high signal intensity is noted in right mastoid air cells - likely mastoiditis/ mastoid effusion
-pres,posterior reversible encephalopathy syndrome
