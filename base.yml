@@ -4064,3 +4064,33 @@ matches:
     word: true
     propagate_case: true
 
+  - trigger: "ceat1"
+    replace: "There is mild volume loss of bilateral cerebral hemispheres with opening of sulci and mild dilatation of ventricles"
+    word: true
+    propagate_case: true
+
+  - trigger: "ceat2"
+    replace: "There is moderate volume loss of bilateral cerebral hemispheres with prominent sulci, extraaxial CSF spaces & moderate dilatation of ventricles"
+    word: true
+    propagate_case: true
+
+  - trigger: "ceat3"
+    replace: "There is severe volume loss of bilateral cerebral hemispheres with enlarged sulci, extraaxial CSF spaces & marked dilatation of ventricles"
+    word: true
+    propagate_case: true
+
+  - trigger: "cea1"
+    replace: "Cerebral atrophy (GCA scale 1)"
+    word: true
+    propagate_case: true
+
+  - trigger: "cea2"
+    replace: "Cerebral atrophy (GCA scale 2)"
+    word: true
+    propagate_case: true
+
+  - trigger: "cea3"
+    replace: "Cerebral atrophy (GCA scale 3)"
+    word: true
+    propagate_case: true
+

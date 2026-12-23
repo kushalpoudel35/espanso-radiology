@@ -812,3 +812,9 @@ wm,white matter
 wo,without
 wss,whole spine screening
 wt,weight
+ceat1,There is mild volume loss of bilateral cerebral hemispheres with opening of sulci and mild dilatation of ventricles
+ceat2,"There is moderate volume loss of bilateral cerebral hemispheres with prominent sulci, extraaxial CSF spaces & moderate dilatation of ventricles"
+ceat3,"There is severe volume loss of bilateral cerebral hemispheres with enlarged sulci, extraaxial CSF spaces & marked dilatation of ventricles"
+cea1,Cerebral atrophy (GCA scale 1)
+cea2,Cerebral atrophy (GCA scale 2)
+cea3,Cerebral atrophy (GCA scale 3)
